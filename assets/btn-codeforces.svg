@@ -1,4 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 182 46" width="182" height="46" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace">
-<defs><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="glow2" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="bc"><rect width="182" height="46" rx="23"/></clipPath><linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
-<rect x="1" y="1" width="180" height="44" rx="22" fill="#0d1020" stroke="#4db3ff" stroke-width="1.5"/><circle cx="26" cy="23" r="14" fill="#4db3ff" fill-opacity=".2" stroke="#4db3ff"/><text x="26" y="27.5" font-size="12" font-weight="bold" fill="#4db3ff" text-anchor="middle">CF</text><text x="110" y="28" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">Codeforces</text><g clip-path="url(#bc)"><rect x="-60" y="0" width="50" height="46" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-60;222;222" keyTimes="0;.3;1" dur="4s" repeatCount="indefinite"/></rect></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 38" width="124" height="38" fill="none" role="img">
+
+
+        <rect x="0.5" y="0.5" width="123" height="37" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+        <g transform="translate(13, 11)">
+          <rect x="2.2" y="7.2" width="2.8" height="6.8" rx="0.8" fill="#8b949e" opacity="0.75"/><rect x="6.6" y="3.0" width="2.8" height="11.0" rx="0.8" fill="#58a6ff" opacity="0.85"/><rect x="11.0" y="5.6" width="2.8" height="8.4" rx="0.8" fill="#8b949e" opacity="0.75"/>
+        </g>
+        <text x="36" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e6edf3">Codeforces</text>
+        <line x1="12" y1="37" x2="112" y2="37" stroke="#58a6ff" stroke-width="1.2" stroke-linecap="round" opacity="0">
+          <animate attributeName="opacity" values="0;0;0.45;0;0" keyTimes="0;0.1;0.2;0.35;1" dur="7s" begin="2.6s" repeatCount="indefinite"/>
+        </line>
+        
 </svg>

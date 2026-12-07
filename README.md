@@ -1,23 +1,25 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Shreyash Shukla — xSWE Intern @ Quicko · 1st Place HackNUthon 6.0 · 2nd Place Breach 2025 · LeetCode Knight · GATE Qualified · CGPA 9.72" />
+<img src="assets/hero.svg" width="100%" alt="Shreyash Shukla — Software Engineer · Cloud Infrastructure, Full-Stack &amp; Applied AI" />
 
 <br/><br/>
 
-<a href="https://shreyashshukla.vercel.app/"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/shreyash-shukla-6a3b5a309/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
-<a href="https://github.com/Shreyash-Shukla"><img src="assets/btn-github.svg" height="46" alt="GitHub" /></a>
-<a href="https://leetcode.com/u/shreyash_shukla"><img src="assets/btn-leetcode.svg" height="46" alt="LeetCode Knight" /></a>
-<a href="https://codeforces.com/profile/shreyash.ext"><img src="assets/btn-codeforces.svg" height="46" alt="Codeforces" /></a>
-<a href="mailto:shreyash.shukla.dev@gmail.com"><img src="assets/btn-mail.svg" height="46" alt="Email" /></a>
+<a href="https://shreyashshukla.vercel.app/"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/shreyash-shukla-6a3b5a309/"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;
+<a href="https://github.com/Shreyash-Shukla"><img src="assets/btn-github.svg" height="38" alt="GitHub" /></a>&nbsp;
+<a href="https://leetcode.com/u/shreyash_shukla"><img src="assets/btn-leetcode.svg" height="38" alt="LeetCode Knight" /></a>&nbsp;
+<a href="https://codeforces.com/profile/shreyash.ext"><img src="assets/btn-codeforces.svg" height="38" alt="Codeforces" /></a>&nbsp;
+<a href="mailto:shreyash.shukla.dev@gmail.com"><img src="assets/btn-mail.svg" height="38" alt="Email" /></a>
 
 </div>
 
+<br/>
+
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="assets/h-about.svg" width="100%" alt="About me" />
+<img src="assets/h-about.svg" width="100%" alt="About" />
 
-<img src="assets/about.svg" width="100%" alt="Terminal: Shreyash Shukla, B.Tech CSE '27 at PDEU, xSWE Intern at Quicko, LeetCode Knight, GATE qualified. Motto: Code it. Ship it. Improve it." />
+<img src="assets/about.svg" width="100%" alt="Terminal: Shreyash Shukla, B.Tech CSE '27 at PDEU, xSWE Intern at Quicko, LeetCode Knight, GATE qualified." />
 
 ```cpp
 class ShreyashShukla {
@@ -57,52 +59,34 @@ public:
 
 <img src="assets/h-achievements.svg" width="100%" alt="Achievements" />
 
-<img src="assets/achievements.svg" width="100%" alt="1st Place HackNUthon 6.0 (300+ teams, 1000+ participants). 2nd Place Breach 2025. LeetCode Knight Badge. Qualified JEE Mains, JEE Advanced and GATE. Government of Gujarat Merit Scholarship. NPTEL Certification, IIT Bombay." />
+<img src="assets/achievements.svg" width="100%" alt="1st Place HackNUthon 6.0, 2nd Place Breach 2025, LeetCode Knight Badge, Qualified JEE Mains, JEE Advanced and GATE, Government of Gujarat Merit Scholarship, NPTEL Certification IIT Bombay." />
 
 <br/>
 
-<img src="assets/metrics.svg" width="100%" alt="CGPA 9.72 out of 10. 4 tools shipped to production. 300+ teams outranked. 2 podium finishes." />
+<img src="assets/metrics.svg" width="100%" alt="CGPA 9.72 out of 10, 4 tools shipped to production, 300+ teams outranked, 2 national podium finishes." />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="assets/h-stack.svg" width="100%" alt="Tech stack" />
+<img src="assets/h-stack.svg" width="100%" alt="Tech Stack" />
 
-<img src="assets/orbit.svg" width="100%" alt="Orbiting tech stack. Languages: Python, TypeScript, JavaScript, C++, Java, SQL, C. Frontend and backend: Next.js, React, Angular, Node.js, FastAPI, Express, Flask. Cloud, DevOps and databases: AWS, Terraform, Docker, Jenkins, PostgreSQL, MongoDB, MySQL, Linux. AI, ML and tools: Pandas, NumPy, Git, Jest, Postman." />
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<img src="assets/h-projects.svg" width="100%" alt="Featured projects" />
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Shreyash-Shukla/FraudShield"><img src="assets/card-fraudshield.svg" width="100%" alt="FraudShield — AI fraud detection. 1st Place HackNUthon 6.0. FastAPI, XGBoost, Next.js, MongoDB, GNN." /></a>
-      <br/><a href="https://github.com/Shreyash-Shukla/FraudShield"><b>View Repository ↗</b></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Shreyash-Shukla/TrustChain"><img src="assets/card-trustchain.svg" width="100%" alt="TrustChain — multi-layer fraud prevention. 2nd Place Breach 2025. Solidity, FastAPI, Next.js, DeepFace, OpenCV." /></a>
-      <br/><a href="https://github.com/Shreyash-Shukla/TrustChain"><b>View Repository ↗</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Shreyash-Shukla/DAGent"><img src="assets/card-dagent.svg" width="100%" alt="DAGent — AI workflow orchestration with MCP tools. Next.js 14, TypeScript, MCP, MongoDB, OAuth 2.0." /></a>
-      <br/><a href="https://github.com/Shreyash-Shukla/DAGent"><b>View Repository ↗</b></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Shreyash-Shukla/DriveMesh"><img src="assets/card-drivemesh.svg" width="100%" alt="DriveMesh — distributed encrypted cloud storage. Python, Flask, Google Drive API, Fernet, OAuth 2.0." /></a>
-      <br/><a href="https://github.com/Shreyash-Shukla/DriveMesh"><b>View Repository ↗</b></a>
-    </td>
-  </tr>
-</table>
-
-</div>
+<img src="assets/orbit.svg" width="100%" alt="Tech stack across Languages, Frontend and Backend, Cloud DevOps and Databases, and AI ML and Tooling." />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="assets/h-beyond.svg" width="100%" alt="Beyond the code" />
+<img src="assets/h-projects.svg" width="100%" alt="Selected Projects" />
+
+<p align="center">
+  <a href="https://github.com/Shreyash-Shukla/FraudShield"><img src="assets/card-fraudshield.svg" width="49%" alt="FraudShield — AI fraud detection. 1st Place HackNUthon 6.0." /></a>
+  <a href="https://github.com/Shreyash-Shukla/TrustChain"><img src="assets/card-trustchain.svg" width="49%" alt="TrustChain — multi-layer fraud prevention. 2nd Place Breach 2025." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Shreyash-Shukla/DAGent"><img src="assets/card-dagent.svg" width="49%" alt="DAGent — AI workflow orchestration with MCP tools." /></a>
+  <a href="https://github.com/Shreyash-Shukla/DriveMesh"><img src="assets/card-drivemesh.svg" width="49%" alt="DriveMesh — distributed encrypted cloud storage." /></a>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/h-beyond.svg" width="100%" alt="Beyond Code" />
 
 ```yaml
 volunteer:
@@ -116,5 +100,7 @@ fun_facts:
   - It works on my machine, and I make it work on yours too
   - Coffee -> Code -> Repeat
 ```
+
+<br/>
 
 <img src="assets/footer.svg" width="100%" alt="First, solve the problem. Then, write the code." />
